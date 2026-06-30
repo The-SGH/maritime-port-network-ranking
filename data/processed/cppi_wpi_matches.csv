@@ -1,0 +1,406 @@
+cppi_rank,cppi_name,match_status,wpi_idx,wpi_id,matched_name,boosted_score,match_method
+1,YANGSHAN,unmatched,,,,,
+2,SALALAH,auto,1252.0,48230.0,Port Raysut; Salalah,73.84615384615384,algorithm
+3,CARTAGENA (COLOMBIA),auto,1171.0,11910.0,Cartagena,120.0,algorithm
+4,TANGER-MEDITERRANEAN,auto,929.0,45753.0,Tangier-Mediterranean,97.5609756097561,algorithm
+5,TANJUNG PELEPAS,auto,3769.0,51587.0,Tanjung Pelepas,120.0,algorithm
+6,CHIWAN,auto,669.0,57818.0,Chiwan,120.0,algorithm
+7,CAI MEP,unmatched,,,,,
+8,GUANGZHOU,auto,178.0,57830.0,Guangzhou,120.0,algorithm
+9,YOKOHAMA,auto,3783.0,61390.0,Yokohama Ko,104.21052631578947,algorithm
+10,ALGECIRAS,auto,224.0,38310.0,Algeciras,120.0,algorithm
+11,HAMAD PORT,unmatched,,,,,
+12,NINGBO,auto,3303.0,59940.0,Ningbo,120.0,algorithm
+13,MAWAN,auto,669.0,57818.0,Mawan,120.0,algorithm
+14,DALIAN,auto,82.0,60250.0,Dalian,120.0,algorithm
+15,HONG KONG,auto,2388.0,57840.0,Hong Kong,120.0,algorithm
+16,PORT SAID,auto,1099.0,45140.0,Port Said; Bur Said,86.66666666666667,algorithm
+17,SINGAPORE,override,403.0,50000.0,Keppel - (East Singapore),,manual_override
+18,KAOHSIUNG,auto,1959.0,20270.0,Koggiung,70.58823529411764,algorithm
+19,VISAKHAPATNAM,auto,1139.0,49480.0,Vishakhapatnam,96.2962962962963,algorithm
+20,YEOSU,unmatched,,,,,
+21,TIANJIN,auto,984.0,60190.0,Tianjin Xin Gang,80.86956521739131,algorithm
+22,YANTIAN,auto,3199.0,57857.0,Yantian,120.0,algorithm
+23,TANJUNG PRIOK,auto,278.0,51130.0,Tanjung Perak,84.61538461538461,algorithm
+24,LIANYUNGANG,auto,3307.0,60130.0,Lianyungang,120.0,algorithm
+25,SHEKOU,auto,3206.0,57777.0,Shekou,120.0,algorithm
+26,CALLAO,unmatched,,,,,
+27,MUNDRA,auto,810.0,48617.0,Mundra,120.0,algorithm
+28,PORT KLANG,auto,976.0,49930.0,Port Klang,120.0,algorithm
+29,KHALIFA PORT,auto,1133.0,49555.0,Haldia Port,86.95652173913044,algorithm
+30,KING ABDULLAH PORT,auto,1391.0,48121.0,King Fahd Port,75.0,algorithm
+31,xIAMEN,auto,3210.0,57870.0,Xiamen,120.0,algorithm
+32,BUSAN,auto,3247.0,60390.0,Busan,120.0,algorithm
+33,GEMLIK,auto,582.0,43340.0,Gemlik,120.0,algorithm
+34,BARCELONA,auto,554.0,38550.0,Barcelona,120.0,algorithm
+35,DAMMAM,auto,884.0,48335.0,Dammam,120.0,algorithm
+36,SAVONA-VADO,auto,947.0,39440.0,Savona,70.58823529411764,algorithm
+37,POSORJA,unmatched,,,,,
+38,FUZHOU,auto,3079.0,59860.0,Fuzhou,120.0,algorithm
+39,ZEEBRUGGE,auto,2884.0,31280.0,Zeebrugge,120.0,algorithm
+40,COLOMBO,auto,1138.0,49240.0,Colombo,120.0,algorithm
+41,PIPAVAV,auto,1135.0,48730.0,Pipavav Bandar,86.66666666666667,algorithm
+42,RIO DE JANEIRO,auto,176.0,12920.0,Rio De Janeiro,120.0,algorithm
+43,KHALIFA BIN SALMAN,auto,606.0,48327.0,Khalifa Bin Salman,120.0,algorithm
+44,BUENAVENTURA,auto,3691.0,15370.0,Buenaventura,120.0,algorithm
+45,LAEM CHABANG,auto,3282.0,57462.0,Laem Chabang,120.0,algorithm
+46,SHIMIZU,auto,1032.0,61460.0,Shimizu Ko,102.35294117647058,algorithm
+47,KAMARAJAR,auto,1141.0,49454.0,Kamarajar Port,98.26086956521739,algorithm
+48,INCHEON,auto,3251.0,60320.0,Inchon,92.3076923076923,algorithm
+49,JEBEL ALI,auto,1299.0,48276.0,Mina Jebel Ali,98.26086956521739,algorithm
+50,LAZARO CARDENAS,auto,3085.0,15765.0,Lazaro Cardenas,120.0,algorithm
+51,AARHUS,auto,1619.0,30260.0,Aarhus,120.0,algorithm
+52,DA CHAN BAY TERMINAL ONE,unmatched,,,,,
+53,CHARLESTON,auto,1793.0,8500.0,Charleston,120.0,algorithm
+54,TOKYO,auto,970.0,61380.0,Tokyo Ko,96.92307692307692,algorithm
+55,PHILADELPHIA,auto,162.0,8110.0,Philadelphia,120.0,algorithm
+56,NAGOYA,auto,762.0,61480.0,Nagoya Ko,100.0,algorithm
+57,KATTUPALLI,auto,1153.0,49454.5,Kattupalli Port,100.0,algorithm
+58,JEDDAH,auto,1228.0,48140.0,Jiddah,83.33333333333334,algorithm
+59,JUBAIL,auto,357.0,48338.0,Al Jubayl,66.66666666666667,algorithm
+60,QINZHOU,auto,3738.0,57820.0,Qinzhou,120.0,algorithm
+61,KARACHI,auto,809.0,48600.0,Karachi,120.0,algorithm
+62,KEELUNG,auto,3762.0,57890.0,Keelung,120.0,algorithm
+63,COCHIN,auto,1107.0,49130.0,Kochi (Cochin),86.66666666666667,algorithm
+64,KOBE,auto,523.0,61560.0,Kobe,120.0,algorithm
+65,PORT EVERGLADES,auto,719.0,8630.0,Port Everglades,120.0,algorithm
+66,SOHAR,unmatched,,,,,
+67,SALVADOR,auto,504.0,12770.0,Bahia Salvador,92.72727272727273,algorithm
+68,HAZIRA,auto,1332.0,48790.0,Hazira,120.0,algorithm
+69,LONDON,auto,1998.0,31470.0,London,120.0,algorithm
+70,HAIPHONG,auto,3294.0,57680.0,Hai Phong,94.11764705882352,algorithm
+71,KRISHNAPATNAM,auto,1110.0,49455.0,Krishnapatnam,120.0,algorithm
+72,WILHELMSHAVEN,auto,2535.0,30910.0,Wilhelmshaven,120.0,algorithm
+73,BEIRUT,auto,1177.0,45030.0,Beirut; Beyrouth,77.14285714285714,algorithm
+74,MIAMI,auto,458.0,8640.0,Miami,120.0,algorithm
+75,BOSTON (USA),auto,560.0,7250.0,Boston,120.0,algorithm
+76,ANTWERP,auto,1606.0,31250.0,Antwerpen,87.5,algorithm
+77,DILISKELESI,unmatched,,,,58.82352941176471,
+78,ITAPOA,unmatched,,,,,
+79,PUERTO LIMON,auto,1284.0,9810.0,Puerto Limon,120.0,algorithm
+80,CHENNAI,auto,1134.0,49450.0,Chennai (Madras),86.66666666666667,algorithm
+81,WILMINGTON (USA-N CAROLINA),auto,1419.0,8470.0,Wilmington,120.0,algorithm
+82,MARSAxLOKK,auto,581.0,40340.0,Marsaxlokk,120.0,algorithm
+83,ZHOUSHAN,auto,1520.0,59960.0,Zhoushan,120.0,algorithm
+84,SOUTHAMPTON,auto,2901.0,35580.0,Southampton,120.0,algorithm
+85,OSAKA,auto,1031.0,61550.0,Osaka,120.0,algorithm
+86,HAIFA,auto,634.0,45080.0,Haifa,120.0,algorithm
+87,AQABA,auto,1223.0,48090.0,Aqaba,120.0,algorithm
+88,BREMERHAVEN,auto,1615.0,30810.0,Bremerhaven,120.0,algorithm
+89,SANTA CRUZ DE TENERIFE,auto,1319.0,38160.0,Santa Cruz De Tenerife,120.0,algorithm
+90,MALAGA,auto,596.0,38370.0,Malaga,120.0,algorithm
+91,ROTTERDAM,auto,2471.0,31140.0,Rotterdam,120.0,algorithm
+92,NEW YORK & NEW JERSEY,auto,508.0,7640.0,New York City,62.5,algorithm
+93,JOHOR,auto,3330.0,49982.0,Johor,120.0,algorithm
+94,POINTE-A-PITRE,auto,3495.0,11450.0,Pointe A Pitre,100.0,algorithm
+95,YOKKAICHI,auto,1020.0,61490.0,Yokkaichi,120.0,algorithm
+96,JAWAHARLAL NEHRU PORT,auto,1130.0,48845.0,Jawaharlal Nehru Port (Nhava Shiva),97.77777777777779,algorithm
+97,CORONEL,auto,3342.0,14400.0,Coronel,120.0,algorithm
+98,TRIPOLI (LEBANON),auto,775.0,45330.0,Tripoli,120.0,algorithm
+99,JACKSONVILLE,auto,1366.0,8580.0,Jacksonville,120.0,algorithm
+100,ALTAMIRA,auto,3347.0,9355.0,Altamira,120.0,algorithm
+101,TANJUNG PERAK,auto,278.0,51130.0,Tanjung Perak,120.0,algorithm
+102,COLON,auto,2177.0,13730.0,Colon,120.0,algorithm
+103,PARANAGUA,auto,2906.0,12980.0,Paranagua,120.0,algorithm
+104,PIRAEUS,auto,275.0,42230.0,Piraievs,80.0,algorithm
+105,OSLO,auto,2761.0,23810.0,Oslo,120.0,algorithm
+106,BERBERA,auto,3235.0,47820.0,Berbera,120.0,algorithm
+107,RIO GRANDE (BRAZIL),auto,3387.0,13060.0,Rio Grande,120.0,algorithm
+108,HALIFAx,auto,1680.0,6340.0,Halifax,120.0,algorithm
+109,TALLINN,unmatched,,,,,
+110,SAN ANTONIO,auto,1521.0,14470.0,Puerto San Antonio,95.86206896551724,algorithm
+111,CAT LAI,auto,3283.0,57575.0,Cat Lai,120.0,algorithm
+112,WELLINGTON,auto,1465.0,55150.0,Wellington,120.0,algorithm
+113,SHANTOU,unmatched,,,,,
+114,FORT-DE-FRANCE,auto,3259.0,11550.0,Fort De France,100.0,algorithm
+115,DANANG,auto,3739.0,57650.0,Da Nang,92.3076923076923,algorithm
+116,SHANGHAI,auto,3312.0,59970.0,Shanghai,120.0,algorithm
+117,HAKATA,auto,681.0,62430.0,Hakata,120.0,algorithm
+118,IZMIR,auto,539.0,44750.0,Izmir,120.0,algorithm
+119,QINGDAO,auto,3316.0,60140.0,Qingdao Gang,93.6842105263158,algorithm
+120,SIAM SEAPORT,auto,3285.0,57461.0,Siam Seaport,120.0,algorithm
+121,HAMBURG,auto,1617.0,30780.0,Hamburg,120.0,algorithm
+122,SOKHNA,auto,1212.0,48030.0,Sokhna Port,90.58823529411764,algorithm
+123,SHARJAH,unmatched,,,,,
+124,VERACRUZ,auto,1271.0,9380.0,Veracruz,120.0,algorithm
+125,PUERTO BARRIOS,auto,3489.0,9620.0,Puerto Barrios,120.0,algorithm
+126,TAICHUNG,unmatched,,,,,
+127,MOJI,auto,1311.0,62140.0,Moji Ko,92.72727272727273,algorithm
+128,VIGO,auto,938.0,37900.0,Vigo,120.0,algorithm
+129,YARIMCA,auto,2697.0,44603.0,Yarimca,120.0,algorithm
+130,NAHA,auto,682.0,62500.0,Naha Ko,92.72727272727273,algorithm
+131,PORT AKDENIZ,auto,3217.0,18730.0,Port Alberni,75.0,algorithm
+132,SAIGON,auto,3288.0,57580.0,Saigon,120.0,algorithm
+133,BATANGAS,auto,3423.0,58320.0,Batangas City,96.19047619047619,algorithm
+134,LISBON,auto,340.0,37990.0,Lisbon,120.0,algorithm
+135,SINES,auto,374.0,38005.0,Sines,120.0,algorithm
+136,LAS PALMAS,auto,1326.0,38170.0,Las Palmas,120.0,algorithm
+137,SAN JUAN,auto,3729.0,11110.0,San Juan,120.0,algorithm
+138,CHU LAI,unmatched,,,,,
+139,KLAIPEDA,auto,3514.0,28660.0,Klaipeda,120.0,algorithm
+140,OMAEZAKI,auto,305.0,61425.0,Omaezaki Ko,104.21052631578947,algorithm
+141,SANTA MARTA,auto,1170.0,11940.0,Santa Marta,120.0,algorithm
+142,VALENCIA,auto,954.0,38480.0,Valencia,120.0,algorithm
+143,CEBU,auto,525.0,58960.0,Cebu,120.0,algorithm
+144,BORUSAN,unmatched,,,,,
+145,SUAPE,auto,3326.0,14990.0,Supe,88.88888888888889,algorithm
+146,MUHAMMAD BIN QASIM,auto,808.0,48605.0,Muhamamad Bin Qasim,97.2972972972973,algorithm
+147,RIO HAINA,auto,3608.0,11045.0,Haina; Rio Haina,95.0,algorithm
+148,QUANZHOU,auto,3202.0,57874.0,Quanzhou,120.0,algorithm
+149,CORK,auto,3078.0,34360.0,Cork,120.0,algorithm
+150,TANJUNG EMAS,unmatched,,,,,
+151,VALPARAISO,auto,3331.0,14500.0,Bahia De Valparaiso,88.96551724137932,algorithm
+152,CAGAYAN DE ORO,auto,695.0,59710.0,Cagayan De Oro,120.0,algorithm
+153,BARRANQUILLA,auto,3273.0,11930.0,Barranquilla,120.0,algorithm
+154,MUUGA HARBOUR,override,3446.0,28484.0,Muuga-Port of Tallin,,manual_override
+155,CHIBA,auto,616.0,61375.0,Chiba Ko,96.92307692307692,algorithm
+156,FREDERICIA,auto,2344.0,30170.0,Fredericia,120.0,algorithm
+157,LIMASSOL,auto,633.0,44950.0,Limassol,120.0,algorithm
+158,AL DUQM,auto,1249.0,48235.0,Al Duqm,120.0,algorithm
+159,HIBIKINADA,auto,761.0,62118.0,Hibikinada,120.0,algorithm
+160,LIRQUEN,auto,3332.0,14425.0,Lirquen,120.0,algorithm
+161,SHUAIBA,auto,346.0,48357.0,Shuaiba,120.0,algorithm
+162,BURGAS,auto,2370.0,43500.0,Burgas,120.0,algorithm
+163,HELSINGBORG,auto,3507.0,24120.0,Helsingborg,120.0,algorithm
+164,PUERTO BOLIVAR (ECUADOR),auto,1173.0,11946.0,Puerto Bolivar,120.0,algorithm
+165,SAGUNTO,auto,957.0,38490.0,Sagunto,120.0,algorithm
+166,MOGADISCIO,auto,786.0,47160.0,Mogadiscio; Mogadishu; Muqdisho,71.28205128205127,algorithm
+167,NEW ORLEANS,auto,455.0,8860.0,New Orleans,120.0,algorithm
+168,KOMPONG SOM,auto,362.0,57485.0,Kampong Saom,86.95652173913044,algorithm
+169,BAR,auto,543.0,41640.0,Bar,120.0,algorithm
+170,SANTO TOMAS DE CASTILLA,auto,3488.0,9625.0,Santo Tomas De Castilla,120.0,algorithm
+171,DUNKIRK,auto,1828.0,3440.0,Dunkirk,120.0,algorithm
+172,ALExANDRIA (EGYPT),auto,1333.0,8240.0,Alexandria,120.0,algorithm
+173,MOBILE,auto,457.0,8770.0,Mobile,120.0,algorithm
+174,TARRAGONA,auto,935.0,38540.0,Tarragona,120.0,algorithm
+175,PUERTO PROGRESO,auto,1264.0,9510.1,Puerto Progreso,120.0,algorithm
+176,PAPEETE,auto,2997.0,55840.0,Papeete,120.0,algorithm
+177,NORRKOPING,auto,2323.0,25190.0,Norrkoping,120.0,algorithm
+178,PUERTO CORTES,auto,3490.0,9650.0,Puerto Cortes,120.0,algorithm
+179,PECEM,unmatched,,,,,
+180,BASSETERRE,auto,3317.0,11400.0,Basseterre,120.0,algorithm
+181,GUSTAVIA,auto,1195.0,11380.0,Gustavia,120.0,algorithm
+182,FELIxSTOWE,auto,1598.0,31560.0,Felixstowe,120.0,algorithm
+183,GIOIA TAURO,auto,602.0,40115.0,Gioia Tauro,120.0,algorithm
+184,PYEONG TAEK,auto,3253.0,60325.0,Pyeongtaek Hang,76.92307692307692,algorithm
+185,ARRECIFE DE LANZAROTE,auto,1328.0,38190.0,Puerto Arrecife,66.66666666666667,algorithm
+186,PANJANG,auto,330.0,50380.0,Panjang,120.0,algorithm
+187,GENERAL SAN MARTIN,auto,3391.0,13600.0,San Martin,71.42857142857143,algorithm
+188,QUY NHON,auto,3298.0,57640.0,Quy Nhon,120.0,algorithm
+189,BALTIMORE (USA),auto,391.0,8210.0,Baltimore,120.0,algorithm
+190,RAUMA,auto,2495.0,27780.0,Rauma,120.0,algorithm
+191,RAVENNA,auto,1040.0,40720.0,Ravenna,120.0,algorithm
+192,HUELVA,auto,217.0,38220.0,Huelva,120.0,algorithm
+193,CAUCEDO,unmatched,,,,,
+194,MUARA,auto,359.0,49980.0,Muar,88.88888888888889,algorithm
+195,LA GUAIRA,auto,3301.0,12150.0,La Guaira,120.0,algorithm
+196,LATAKIA,auto,1338.0,45010.0,Latakia,120.0,algorithm
+197,CONAKRY,auto,1323.0,45855.0,Conakry,120.0,algorithm
+198,COPENHAGEN,auto,3503.0,29230.0,Copenhagen,120.0,algorithm
+199,SHIBUSHI,auto,1021.0,62224.0,Shibushi Wan,100.0,algorithm
+200,CIVITAVECCHIA,auto,251.0,39810.0,Civitavecchia,120.0,algorithm
+201,BELL BAY,unmatched,,,,,
+202,The CPPI,unmatched,,,,,
+203,BRIDGETOWN,auto,3245.0,11690.0,Bridgetown,120.0,algorithm
+204,GIJON,auto,219.0,37560.0,Gijon,120.0,algorithm
+205,POINT LISAS PORTS,auto,3357.0,11725.0,Point Lisas Port,96.96969696969697,algorithm
+206,PLOCE,auto,152.0,41410.0,Ploce,120.0,algorithm
+207,TARTOUS,auto,1176.0,45003.0,Tartous,120.0,algorithm
+208,SHUWAIKH,auto,1900.0,320.0,Husavik,66.66666666666667,algorithm
+209,CADIZ,auto,216.0,38290.0,Cadiz,120.0,algorithm
+210,TEESPORT,auto,2890.0,31720.0,Teesport,120.0,algorithm
+211,FERROL,auto,218.0,37740.0,Ferrol,120.0,algorithm
+212,PHILIPSBURG,auto,1201.0,11370.0,Philipsburg,120.0,algorithm
+213,CASTELLON,auto,228.0,38500.0,Castellon De La Plana,80.0,algorithm
+214,HELSINKI,auto,2391.0,28190.0,Helsinki,120.0,algorithm
+215,BREST,auto,861.0,36460.0,Rade De Brest,75.55555555555556,algorithm
+216,KRISTIANSAND,auto,1773.0,23550.0,Kristiansand,120.0,algorithm
+217,BORDEAUx,auto,1640.0,37190.0,Bordeaux,120.0,algorithm
+218,SALERNO,auto,327.0,40040.0,Salerno,120.0,algorithm
+219,PORT TAMPA BAY,override,716.0,8670.0,Tampa,,manual_override
+220,PORT AU PRINCE,auto,3499.0,10880.0,Port Au Prince,120.0,algorithm
+221,CASTRIES,auto,1206.0,11630.0,Castries,120.0,algorithm
+222,OITA,auto,703.0,62160.0,Oita Ko,92.72727272727273,algorithm
+223,HERAKLION,auto,126.0,43130.0,Iraklion,82.35294117647058,algorithm
+224,HONOLULU,auto,1526.0,56280.0,Honolulu,120.0,algorithm
+225,VOLOS,auto,915.0,42470.0,Volos,120.0,algorithm
+226,FREETOWN,auto,1322.0,45862.0,Freetown,120.0,algorithm
+227,SUBIC BAY,auto,3413.0,58395.0,Subic Bay,120.0,algorithm
+228,SONGKHLA,auto,3284.0,57439.0,Songkhla Harbor,89.56521739130434,algorithm
+229,PUERTO QUETZAL,auto,3404.0,15660.0,Puerto Quetzal,120.0,algorithm
+230,BILBAO,auto,914.0,37400.0,Puerto De Bilbao,74.54545454545453,algorithm
+231,PARAMARIBO,auto,1487.0,12410.0,Paramaribo,120.0,algorithm
+232,NGHI SON,unmatched,,,,,
+233,RADES,auto,440.0,45432.0,Rades,120.0,algorithm
+234,APRA HARBOR,auto,3270.0,56550.0,Apra Harbor,120.0,algorithm
+235,NEW MANGALORE,auto,1106.0,49030.0,New Mangalore,120.0,algorithm
+236,CRISTOBAL,auto,3598.0,9860.0,Puerto Cristobal,92.0,algorithm
+237,ADEN,auto,1237.0,48190.0,Aden,120.0,algorithm
+238,ALICANTE,auto,125.0,38440.0,Alicante,120.0,algorithm
+239,BIG CREEK,auto,1283.0,9598.0,Big Creek,120.0,algorithm
+240,VARNA,auto,2760.0,43510.0,Varna,120.0,algorithm
+241,PALERMO,auto,331.0,40130.0,Porto Di Palermo,80.86956521739131,algorithm
+242,SYAMA PRASAD MOOKERJEE PORT,override,1129.0,49560.0,Calcutta,,manual_override
+243,PAITA,auto,3732.0,15170.0,Paita,120.0,algorithm
+244,MALABO,auto,1509.0,46320.0,Malabo,120.0,algorithm
+245,ANCONA,auto,292.0,40660.0,Ancona,120.0,algorithm
+246,SEVILLE,auto,2593.0,38270.0,Seville,120.0,algorithm
+247,MARIEL,auto,3586.0,10090.0,Mariel,120.0,algorithm
+248,TRABZON,auto,2937.0,44390.0,Trabzon,120.0,algorithm
+249,GOTHENBURG,auto,1634.0,24020.0,Gothenburg,120.0,algorithm
+250,YANGON,auto,1260.0,49650.0,Rangoon,76.92307692307692,algorithm
+251,GAVLE,auto,1625.0,25590.0,Gavle,120.0,algorithm
+252,GRANGEMOUTH,auto,1586.0,32010.0,Grangemouth,120.0,algorithm
+253,NASSAU,auto,1210.0,9990.0,Nassau,120.0,algorithm
+254,GHAZAOUET,auto,179.0,45670.0,Ghazaouet,120.0,algorithm
+255,BARI,auto,291.0,40530.0,Bari,120.0,algorithm
+256,MANAUS,auto,3336.0,12560.0,Manaus,120.0,algorithm
+257,KOTKA,auto,2200.0,28230.0,Kotka,120.0,algorithm
+258,NOVOROSSIYSK,auto,1562.0,44200.0,Novorossiysk,120.0,algorithm
+259,CALDERA (COSTA RICA),auto,3719.0,14630.0,Puerto Caldera,86.66666666666667,algorithm
+260,BLUFF,override,3376.0,55400.0,Bluff Harbor,,manual_override
+261,SAINT JOHN,auto,2773.0,6550.0,St John,82.35294117647058,algorithm
+262,NANTES-ST NAZAIRE,auto,747.0,36850.0,St Nazaire,74.07407407407408,algorithm
+263,BATUMI,auto,1887.0,44350.0,Batumi,120.0,algorithm
+264,TIMARU,auto,3663.0,55350.0,Timaru,120.0,algorithm
+265,ZARATE,auto,3367.0,13700.0,Zarate,120.0,algorithm
+266,PORT OF SPAIN,auto,3365.0,11720.0,Port Of Spain,120.0,algorithm
+267,GENERAL SANTOS,auto,333.0,59485.0,General Santos,120.0,algorithm
+268,NELSON,auto,1491.0,55290.0,Nelson,120.0,algorithm
+269,BUENOS AIRES,auto,1727.0,13760.0,Buenos Aires,120.0,algorithm
+270,VENICE,unmatched,,,,,
+271,BATA,auto,1498.0,46305.0,Bata,120.0,algorithm
+272,GDYNIA,auto,3502.0,28740.0,Gdynia,120.0,algorithm
+273,BANGKOK,auto,3295.0,57450.0,Bangkok,120.0,algorithm
+274,TAKORADI,auto,1244.0,46040.0,Takoradi,120.0,algorithm
+275,KUANTAN,auto,122.0,57410.0,Kuantan New Port,80.86956521739131,algorithm
+276,AMBARLI,auto,2014.0,43388.0,Ambarli,120.0,algorithm
+277,RIGA,auto,3526.0,28610.0,Riga,120.0,algorithm
+278,HUENEME,auto,721.0,16120.0,Port Hueneme,93.6842105263158,algorithm
+279,DAVAO,auto,350.0,59430.0,Davao,120.0,algorithm
+280,NEMRUT BAY,unmatched,,,,,
+281,KOTA KINABALU,auto,3776.0,51690.0,Kota Kinabalu,120.0,algorithm
+282,UMM QASR,auto,284.0,48399.0,Umm Qasr,120.0,algorithm
+283,SEPETIBA,auto,1769.0,12935.0,Sepetiba Terminal,84.0,algorithm
+284,SAMSUN,auto,2743.0,44450.0,Samsun,120.0,algorithm
+285,NOUMEA,auto,3667.0,57320.0,Noumea,120.0,algorithm
+286,ENSENADA,auto,341.0,15990.0,Ensenada,120.0,algorithm
+287,VILA DO CONDE,auto,2815.0,12491.0,Vila Do Conde,120.0,algorithm
+288,AGADIR,auto,355.0,45802.0,Agadir,120.0,algorithm
+289,PORT MORESBY,auto,3742.0,53160.0,Port Moresby,120.0,algorithm
+290,LEIxOES,auto,369.0,37950.0,Porto De Leixoes,80.86956521739131,algorithm
+291,KUCHING,auto,3794.0,51560.0,Kuching,120.0,algorithm
+292,OTAGO HARBOUR,auto,3665.0,55370.0,Otago Harbor,96.0,algorithm
+293,VLISSINGEN,auto,2750.0,31210.0,Vlissingen,120.0,algorithm
+294,SANTOS,auto,2661.0,12970.0,Santos,120.0,algorithm
+295,PUERTO CABELLO,auto,3310.0,12120.0,Puerto Cabello,120.0,algorithm
+296,LIVERPOOL (UNITED KINGDOM),auto,1662.0,34690.0,Liverpool,120.0,algorithm
+297,CATANIA,auto,604.0,40270.0,Catania,120.0,algorithm
+298,GEORGETOWN (GUYANA),auto,1472.0,46670.0,Georgetown,120.0,algorithm
+299,PENANG,unmatched,,,,,
+300,TOAMASINA,auto,3454.0,47540.0,Toamasina,120.0,algorithm
+301,PORT OF VIRGINIA,override,128.0,8280.0,Norfolk,,manual_override
+302,DUBLIN,auto,3093.0,34480.0,Dublin,120.0,algorithm
+303,NAMIBE,auto,1480.0,46610.0,Namibe,120.0,algorithm
+304,PORT VICTORIA,auto,3447.0,47220.0,Mahe; Port Victoria,103.87096774193549,algorithm
+305,ONNE,auto,3701.0,46208.0,Onne,120.0,algorithm
+306,LIVORNO,auto,93.0,39590.0,Livorno,120.0,algorithm
+307,MAYOTTE,unmatched,,,,,
+308,BELAWAN,auto,541.0,50730.0,Belawan,120.0,algorithm
+309,LAGOS (NIGERIA),auto,862.0,38010.0,Lagos,120.0,algorithm
+310,MANILA,auto,3417.0,58370.0,Manila,120.0,algorithm
+311,MELBOURNE,auto,3626.0,54030.0,Melbourne,120.0,algorithm
+312,HOUSTON,auto,77.0,9240.0,Houston,120.0,algorithm
+313,SAN VICENTE,auto,1006.0,57995.0,Port San Vicente,101.4814814814815,algorithm
+314,BALBOA,auto,3583.0,15410.0,Balboa,120.0,algorithm
+315,GUAYAQUIL,auto,3693.0,15270.0,Guayaquil,120.0,algorithm
+316,ARICA,unmatched,,,,,
+317,KHOMS,auto,1889.0,45323.0,Khoms,120.0,algorithm
+318,LOME,auto,1241.0,46090.0,Lome,120.0,algorithm
+319,GENOA,auto,551.0,39470.0,Genova,90.9090909090909,algorithm
+320,PORT REUNION,auto,2899.0,1605.0,Port Union,90.9090909090909,algorithm
+321,IVOIRE),unmatched,,,,,
+322,MAZATLAN,auto,877.0,15810.0,Mazatlan,120.0,algorithm
+323,TURBO,auto,3599.0,11880.0,Turbo,120.0,algorithm
+324,PORT BOTANY,auto,3647.0,53655.0,Port Botany,120.0,algorithm
+325,MAPUTO,auto,534.0,46870.0,Maputo,120.0,algorithm
+326,LAE,auto,3784.0,53230.0,Lae,120.0,algorithm
+327,THESSALONIKI,auto,923.0,42530.0,Thessaloniki,120.0,algorithm
+328,MOMBASA,auto,87.0,47100.0,Mombasa,120.0,algorithm
+329,LA SPEZIA,auto,550.0,39520.0,La Spezia,120.0,algorithm
+330,CORINTO,auto,3399.0,15550.0,Corinto,120.0,algorithm
+331,MANZANILLO (MExICO),auto,866.0,15770.0,Manzanillo,120.0,algorithm
+332,CASABLANCA,auto,339.0,45793.0,Casablanca,120.0,algorithm
+333,MEJILLONES,auto,1846.0,14670.0,Mejillones,120.0,algorithm
+334,CHATTOGRAM,override,1132.0,49590.0,Chittagong,,manual_override
+335,VITORIA,auto,3555.0,12850.0,Vitoria,120.0,algorithm
+336,NAPIER,auto,624.0,55130.0,Napier,120.0,algorithm
+337,BRISBANE,auto,3642.0,53490.0,Brisbane,120.0,algorithm
+338,GREENOCK,auto,2231.0,33390.0,Greenock,120.0,algorithm
+339,NAPLES,auto,296.0,39960.0,Naples,120.0,algorithm
+340,BEIRA,auto,533.0,46890.0,Beira,120.0,algorithm
+341,EL DEKHEILA,auto,83.0,48076.0,Eilat; Elath,63.63636363636363,algorithm
+342,DURRES,auto,542.0,41670.0,Durres,120.0,algorithm
+343,GDANSK,auto,1705.0,28710.0,Gdansk,120.0,algorithm
+344,MONROVIA,auto,3241.0,45940.0,Monrovia,120.0,algorithm
+345,ADELAIDE,auto,3625.0,54220.0,Port Adelaide,96.19047619047619,algorithm
+346,ALGIERS,auto,180.0,45570.0,Algiers,120.0,algorithm
+347,TAURANGA,auto,3378.0,55080.0,Tauranga,120.0,algorithm
+348,MONTREAL,auto,575.0,2235.0,Montreal,120.0,algorithm
+349,POTI,unmatched,,,,,
+350,AUCKLAND,auto,3377.0,55060.0,Auckland,120.0,algorithm
+351,SETUBAL,auto,373.0,38000.0,Setubal,120.0,algorithm
+352,IQUIQUE,auto,3695.0,14760.0,Iquique,120.0,algorithm
+353,ABIDJAN,auto,1240.0,46000.0,Abidjan,120.0,algorithm
+354,MARSEILLE,auto,553.0,38810.0,Marseille,120.0,algorithm
+355,CONSTANTZA,auto,1571.0,43560.0,Constanta,94.73684210526316,algorithm
+356,VANCOUVER (CANADA),auto,2491.0,16950.0,Vancouver,120.0,algorithm
+357,OWENDO,auto,1485.0,46435.0,Port Owendo,90.58823529411764,algorithm
+358,NOUAKCHOTT,auto,3238.0,45814.0,Nouakchott,120.0,algorithm
+359,FREEPORT (BAHAMAS),auto,1200.0,9985.0,Freeport,120.0,algorithm
+360,SEATTLE,auto,2679.0,17730.0,Seattle,120.0,algorithm
+361,BENGHAZI,auto,763.0,45280.0,Banghazi,87.5,algorithm
+362,KOPER,auto,404.0,40860.0,Koper,120.0,algorithm
+363,NACALA,auto,336.0,46935.0,Nacala,120.0,algorithm
+364,TIN CAN ISLAND,auto,1239.0,46131.0,Tin Can Island,120.0,algorithm
+365,BRISTOL,auto,2440.0,8150.0,Bristol,120.0,algorithm
+366,KRIBI DEEP SEA PORT,auto,1303.0,46295.0,Kribi Deep Sea Port,120.0,algorithm
+367,DAR ES SALAAM,auto,531.0,47010.0,Dar Es Salaam,120.0,algorithm
+368,QASR AHMED,unmatched,,,,,
+369,PORT LOUIS,auto,989.0,11470.0,Port Louis,120.0,algorithm
+370,DOUALA,auto,1309.0,46280.0,Douala,120.0,algorithm
+371,BINTULU,auto,3796.0,51585.0,Bintulu Port,93.6842105263158,algorithm
+372,LE HAVRE,auto,754.0,35840.0,Port Of Le Havre,86.66666666666667,algorithm
+373,LONG BEACH,auto,1364.0,16070.0,Long Beach,120.0,algorithm
+374,FREMANTLE,auto,3572.0,54520.0,Fremantle,120.0,algorithm
+375,LOS ANGELES,auto,1363.0,16080.0,Los Angeles,120.0,algorithm
+376,TEMA,auto,1235.0,46070.0,Tema,120.0,algorithm
+377,IMBITUBA,auto,1729.0,13040.0,Imbituba,120.0,algorithm
+378,KINGSTON (JAMAICA),auto,815.0,7680.0,Kingston,120.0,algorithm
+379,DJIBOUTI,auto,1250.0,47850.0,Djibouti,120.0,algorithm
+380,WALVIS BAY,auto,1506.0,46640.0,Walvis Bay,120.0,algorithm
+381,DAKAR,auto,88.0,45820.0,Dakar,120.0,algorithm
+382,BEJAIA,auto,538.0,45550.0,Bejaia,120.0,algorithm
+383,ACAJUTLA,auto,3400.0,15640.0,Acajutla,120.0,algorithm
+384,MONTEVIDEO,auto,2175.0,13120.0,Montevideo,120.0,algorithm
+385,LYTTELTON,auto,3664.0,55320.0,Port Lyttelton,98.26086956521739,algorithm
+386,MATADI,auto,1555.0,46530.0,Matadi,120.0,algorithm
+387,DAMIETTA,auto,742.0,45151.0,Damietta,120.0,algorithm
+388,PORT SUDAN,auto,1226.0,47940.0,Port Sudan,120.0,algorithm
+389,LUANDA,auto,1473.0,46560.0,Luanda,120.0,algorithm
+390,ASHDOD,auto,114.0,45100.0,Ashdod,120.0,algorithm
+391,PORT ELIZABETH,auto,919.0,46820.0,Port Elizabeth,120.0,algorithm
+392,ISKENDERUN,auto,586.0,44880.0,Iskenderun,120.0,algorithm
+393,ITAJAI,auto,3237.0,13020.0,Itajai,120.0,algorithm
+394,POINTE-NOIRE,auto,3094.0,1957.0,Pointe Noire,100.0,algorithm
+395,SAVANNAH,auto,723.0,8530.0,Savannah,120.0,algorithm
+396,TRIESTE,auto,3074.0,40820.0,Trieste,120.0,algorithm
+397,OAKLAND,auto,452.0,16340.0,Oakland,120.0,algorithm
+398,DURBAN,auto,535.0,46850.0,Durban,120.0,algorithm
+399,PRINCE RUPERT,auto,2607.0,18950.0,Prince Rupert,120.0,algorithm
+400,RIJEKA,auto,276.0,41010.0,Rijeka Luka,90.58823529411764,algorithm
+401,TACOMA,auto,2732.0,17700.0,Tacoma,120.0,algorithm
+402,COTONOU,auto,1246.0,46110.0,Cotonou,120.0,algorithm
+403,MERSIN,auto,888.0,44860.0,Mersin,120.0,algorithm
+404,NGQURA,unmatched,,,,,
+405,CAPE TOWN,auto,1482.0,46770.0,Cape Town,120.0,algorithm

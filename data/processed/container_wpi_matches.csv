@@ -1,0 +1,55 @@
+wpi_port_name,wpi_idx,wpi_lat,wpi_lon,match_score,match_method,matched,query_name,original_name,TEU_value,TEU_year,log1p_TEU,is_mega_hub
+Shanghai,3312.0,31.216667,121.5,120.0,fuzzy_auto,True,Shanghai,Shanghai,43303.0,2019.0,10.676000288476814,True
+Keppel - (East Singapore),403.0,1.283333,103.85,100.0,manual_override,True,Singapore,Singapore,37195.0,2019.0,10.523956507598088,True
+Ningbo,3303.0,29.883333,121.55,100.0,manual_override,True,Ningbo-Zhoushan,Ningbo-Zhoushan,27530.0,2019.0,10.223067921487123,True
+Yantian,3199.0,22.583333,114.266667,100.0,manual_override,True,Shenzhen,Shenzhen,25770.0,2019.0,10.15700510770532,True
+Qingdao Gang,3316.0,36.033333,120.266667,120.0,fuzzy_auto,True,Qingdao,Qingdao,21010.0,2019.0,9.95280138908905,True
+Busan,3247.0,35.1,129.033333,120.0,fuzzy_auto,True,Busan,Busan,21992.0,2019.0,9.998479499891696,True
+Tianjin Xin Gang,984.0,38.966667,117.833333,120.0,fuzzy_auto,True,Tianjin,Tianjin,17264.0,2019.0,9.756436609824092,True
+Guangzhou,178.0,23.116667,113.233333,120.0,fuzzy_auto,True,Guangzhou,Guangzhou,23236.0,2019.0,10.053501114853614,True
+Los Angeles,1363.0,33.75,-118.25,120.0,fuzzy_auto,True,Los Angeles,Los Angeles / Long Beach,16969.0,2019.0,9.739202358228273,True
+Long Beach,1364.0,33.766667,-118.183333,120.0,fuzzy_auto,True,Long Beach,Los Angeles / Long Beach,16969.0,2019.0,9.739202358228273,True
+Mina Jabal Ali,1299.0,25.016667,55.05,100.0,manual_override,True,Jebel Ali,Jebel Ali,14111.0,2019.0,9.554780778246572,False
+Hong Kong,2388.0,22.266667,114.2,120.0,fuzzy_auto,True,Hong Kong,Hong Kong,18361.0,2019.0,9.818038590703646,True
+Port Klang,976.0,3.0,101.4,120.0,fuzzy_auto,True,Port Klang,Port Klang,13580.0,2019.0,9.516427036104067,False
+Rotterdam,2471.0,51.9,4.483333,120.0,fuzzy_auto,True,Rotterdam,Rotterdam,14810.0,2019.0,9.603125426926972,False
+Xiamen,3210.0,24.45,118.066667,120.0,fuzzy_auto,True,Xiamen,Xiamen,11122.0,2019.0,9.316770315592029,False
+Antwerpen,1606.0,51.216667,4.4,107.5,fuzzy_auto,True,Antwerp,Antwerp,11860.0,2019.0,9.381010986029276,False
+Tanjung Pelepas,3769.0,1.35,103.55,120.0,fuzzy_auto,True,Tanjung Pelepas,Tanjung Pelepas,9100.0,2019.0,9.116139576577355,False
+Kao-Hsiung,3460.0,22.616667,120.25,100.0,manual_override,True,Kaohsiung,Kaohsiung,10428.0,2019.0,9.252345666121213,False
+Laem Chabang,3282.0,13.083333,100.883333,100.0,manual_override,True,Laem Chabang,Laem Chabang,8106.0,2019.0,9.000483164987708,False
+Tanger,147.0,35.783333,-5.816667,100.0,manual_override,True,Tanger-Med,Tanger-Med,4801.0,2019.0,8.4767877767812,False
+New York City,508.0,40.7,-74.016667,120.0,fuzzy_auto,True,New York,New York / New Jersey,7471.0,2019.0,8.918917979908679,False
+Jersey City,443.0,40.716667,-74.033333,75.0,fuzzy_auto,True,New Jersey,New York / New Jersey,7471.0,2019.0,8.918917979908679,False
+Hamburg,1617.0,53.55,9.933333,120.0,fuzzy_auto,True,Hamburg,Hamburg,9274.0,2019.0,9.135077887475635,False
+Taicang,2988.0,31.65,121.2,120.0,fuzzy_auto,True,Taicang,Taicang / Suzhou,5152.0,2019.0,8.547334348328224,False
+,,,,,confirmed_no_match,False,Suzhou,Taicang / Suzhou,5152.0,2019.0,8.547334348328224,False
+Thanh Ho Chi Minh,3288.0,10.766667,106.716667,100.0,manual_override,True,Saigon,Saigon,7220.0,2019.0,8.884748726451182,False
+,,,,,confirmed_no_match,False,Tanjung Priok,Tanjung Priok,7640.0,2019.0,8.941283763647567,False
+Colombo,1138.0,6.95,79.84999999999998,120.0,fuzzy_auto,True,Colombo,Colombo,7228.0,2019.0,8.885855993000296,False
+Mundra,810.0,22.728333333,69.706666667,120.0,fuzzy_auto,True,Mundra,Mundra,5657.0,2019.0,8.640825751861513,False
+Jawaharlal Nehru Port (Nhava Shiva),1130.0,18.95,72.95,100.0,manual_override,True,Nhava Sheva,Nhava Sheva / Mumbai,5100.0,2019.0,8.537191877922927,False
+Mumbai (Bombay),1145.0,18.966667,72.866667,120.0,fuzzy_auto,True,Mumbai,Nhava Sheva / Mumbai,5100.0,2019.0,8.537191877922927,False
+Savannah,723.0,32.083333,-81.08333299999998,120.0,fuzzy_auto,True,Savannah,Savannah,4599.0,2019.0,8.433811582477187,False
+Rizhao,3313.0,35.383333,119.566667,120.0,fuzzy_auto,True,Rizhao,Rizhao,4500.0,2019.0,8.412054873292933,False
+Hai Phong,3294.0,20.916667,106.683333,120.0,fuzzy_auto,True,Hai Phong,Hai Phong,5133.0,2019.0,8.543640361431086,False
+Vung Tau,3300.0,10.35,107.066667,75.0,fuzzy_auto,True,Vũng Tàu,Vũng Tàu,3742.0,2019.0,8.22764270790443,False
+Lianyungang,3307.0,34.733333,119.45,120.0,fuzzy_auto,True,Lianyungang,Lianyungang,4780.0,2019.0,8.472405008626103,False
+Manila,3417.0,14.583333,120.966667,120.0,fuzzy_auto,True,Manila,Manila,5315.0,2019.0,8.578476419833136,False
+Qinzhou,3738.0,21.733333,108.583333,120.0,fuzzy_auto,True,Qinzhou,Qinzhou,2580.0,2019.0,7.855932199718614,False
+Colon,2177.0,-32.216667,-58.133333,80.0,fuzzy_auto,True,Colón,Colón,4379.0,2019.0,8.384804003370492,False
+Piraievs,275.0,37.933333,23.65,80.0,fuzzy_auto,True,Piraeus,Piraeus,5648.0,2019.0,8.639233817325263,False
+Valencia,954.0,39.45,-0.316667,120.0,fuzzy_auto,True,Valencia,Valencia,5439.0,2019.0,8.601534339849989,False
+Yingkou,999.0,40.683333,122.233333,120.0,fuzzy_auto,True,Yingkou,Yingkou,5480.0,2019.0,8.609042845046117,False
+,,,,,confirmed_no_match,False,Santos,Santos,4165.0,2019.0,8.334711621820917,False
+Jiddah,1228.0,21.483333,39.183333,83.33333333333333,fuzzy_auto,True,Jeddah,Jeddah,4433.0,2019.0,8.397057390176256,False
+Algeciras,224.0,36.133333,-5.433333,120.0,fuzzy_auto,True,Algeciras,Algeciras,5125.0,2019.0,8.542080906924017,False
+Bremerhaven,1615.0,53.533333,8.583333,120.0,fuzzy_auto,True,Bremerhaven,Bremerhaven,4856.0,2019.0,8.488176242345745,False
+,,,,,confirmed_no_match,False,Salalah,Salalah,4109.0,2019.0,8.32117830749028,False
+Dalian,82.0,38.916667,121.666667,120.0,fuzzy_auto,True,Dalian,Dalian,10210.0,2019.0,9.231220849555537,False
+Tokyo Ko,970.0,35.666667,139.75,120.0,fuzzy_auto,True,Tokyo,Tokyo,4510.0,2019.0,8.414274137408396,False
+Abu Zaby,1453.0,24.5,54.333333,100.0,manual_override,True,Abu Dhabi,Abu Dhabi,2780.0,2019.0,7.930565854233965,False
+,,,,,confirmed_no_match,False,Port Said,Port Said,3816.0,2019.0,8.247220052745229,False
+Yantai,1011.0,37.55,121.45,120.0,fuzzy_auto,True,Yantai,Yantai,3102.0,2019.0,8.04012466444838,False
+Houston,77.0,29.75,-95.28333300000001,120.0,fuzzy_auto,True,Houston,Houston,2987.0,2019.0,8.002359546252707,False
+,,,,,confirmed_no_match,False,Tanjung Perak,Tanjung Perak,,,0.0,False
